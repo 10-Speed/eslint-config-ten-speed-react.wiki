@@ -1,0 +1,1 @@
+All you need to do is create a new release in repository [releases](https://github.com/10-Speed/eslint-config-ten-speed-react/releases) section.
