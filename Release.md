@@ -8,7 +8,7 @@ All you need to do is create a new release in repository [releases](https://gith
 5. (optional) Add some change log notes if necessary (e.g. how to fix breaking changes in destination project)
 6. Make sure `Set as the latest release` is selected and click `Publish release`
 
-Done! Publish pipeline should be triggered and shortly (@10speed/eslint-config-ten-speed-react)[https://www.npmjs.com/package/@10speed/eslint-config-ten-speed-react] should be published with a new version on npm
+Done! Publish pipeline should be triggered and shortly [@10speed/eslint-config-ten-speed-react](https://www.npmjs.com/package/@10speed/eslint-config-ten-speed-react) should be published with a new version on npm
 
 ## Versioning
 TLDR: by default increment `patch` version `1.0.1` -> `1.0.2`
