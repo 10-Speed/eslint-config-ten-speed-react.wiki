@@ -2,7 +2,7 @@ All you need to do is create a new release in repository [releases](https://gith
 
 ## Release steps
 1. Click [Draft new release](https://github.com/10-Speed/eslint-config-ten-speed-react/releases/new)
-2. Create a new tag. The tag should be incremented from the previously released version (see Versioning section)
+2. Create a new tag. The tag should be incremented manually from the previously released version (see Versioning section)
 3. Set the release title the same as the tag.
 4. Click on `generate release notes` in the description box.
 5. (optional) Add some change log notes if necessary (e.g. how to fix breaking changes in destination project)
